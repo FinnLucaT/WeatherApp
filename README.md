@@ -4,6 +4,10 @@ Eine kleine Desktop-Wetteranwendung, die ich mit C# und WPF umgesetzt habe.
 
 Das Projekt entstand auf Basis eines Tutorials und wurde von mir anschließend angepasst und erweitert. Ziel war es, den Umgang mit WPF, APIs, HTTP-Anfragen und JSON-Daten praktisch zu üben.
 
+## Screenshot
+
+![WeatherApp](Screenshots/WeatherApp.png)
+
 ## Funktionen
 
 - Suche nach Städten
