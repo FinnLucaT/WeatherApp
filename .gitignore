@@ -1,0 +1,7 @@
+﻿# Lokaler API-Key
+apikey.txt
+
+# Visual Studio
+.vs/
+bin/
+obj/
