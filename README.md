@@ -1,37 +1,37 @@
 # WeatherApp
 
-Eine kleine Desktop-Wetteranwendung, die ich mit C# und WPF umgesetzt habe.
+A small desktop weather application built with C# and WPF.
 
-Das Projekt entstand auf Basis eines Tutorials und wurde von mir anschließend angepasst und erweitert. Ziel war es, den Umgang mit WPF, APIs, HTTP-Anfragen und JSON-Daten praktisch zu üben.
+The project was originally based on a tutorial and was later modified and extended by me. I used it to gain practical experience with WPF, APIs, HTTP requests and JSON data.
 
 ## Screenshot
 
 ![WeatherApp](Screenshots/WeatherApp.png)
 
-## Funktionen
+## Features
 
-- Suche nach Städten
-- Abruf aktueller Wetterdaten über die OpenWeather API
-- Anzeige von Temperatur, Wetterinformationen und weiteren Daten
-- Verarbeitung von JSON-Daten
-- Grafische Oberfläche mit WPF
+* Search for weather information by city
+* Retrieve current weather data from the OpenWeather API
+* Display temperature, weather conditions and additional information
+* Process JSON data returned by the API
+* Desktop user interface built with WPF
 
-## Verwendete Technologien
+## Technologies
 
-- C#
-- .NET 8
-- WPF / XAML
-- OpenWeather API
-- Newtonsoft.Json
+* C#
+* .NET 8
+* WPF / XAML
+* OpenWeather API
+* Newtonsoft.Json
 
-## API-Key
+## API Key
 
-Für die Nutzung wird ein eigener OpenWeather-API-Key benötigt.
+An OpenWeather API key is required to run the application.
 
-Dazu muss im Projektordner eine Datei mit dem Namen `apikey.txt` erstellt werden. In dieser Datei wird ausschließlich der eigene API-Key eingetragen.
+Create a file named `apikey.txt` in the project directory and add your API key to the file.
 
-Die Datei wird durch `.gitignore` nicht in das Repository aufgenommen.
+The `apikey.txt` file is excluded from the repository through `.gitignore` to prevent the API key from being committed.
 
-## Hintergrund
+## Background
 
-Dieses Projekt gehört zu meinen ersten praktischen Projekten mit C# und dient dazu, meine Kenntnisse in der Softwareentwicklung weiter auszubauen.
+This is one of my first practical C# projects and was created as part of my ongoing learning in software development.
